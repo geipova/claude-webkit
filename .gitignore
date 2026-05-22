@@ -1,15 +1,19 @@
-# Built landing page
-site/
-build/
-
 # Dependencies
 node_modules/
+.pnp
+.pnp.*
 
-# Environment
+# Environment — NEVER commit keys
 .env
 .env.local
 .env.production
 .env.development
+.env*.local
+
+# Next.js build output
+.next/
+out/
+build/
 
 # OS
 .DS_Store
@@ -24,16 +28,17 @@ Thumbs.db
 # Vercel
 .vercel/
 
-# Next.js (inside site/)
-.next/
-out/
-
 # Debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+*.tsbuildinfo
 
 # Playwright
 playwright-cli-screenshots/
-*.png
-!docs/**/*.png
+
+# Generated AI images (client-specific, not part of template)
+site/public/images/
+
+# TypeScript next-env (auto-generated)
+site/next-env.d.ts
